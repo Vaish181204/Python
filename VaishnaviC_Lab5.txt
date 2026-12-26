@@ -1,0 +1,43 @@
+# Accept 10 integer values
+numbers = []
+
+for i in range(10):
+    num = int(input("Enter a number: "))
+    numbers.append(num)
+
+# Remove duplicate values
+unique_numbers = list(set(numbers))
+
+# Find second-largest distinct number
+if len(unique_numbers) >= 2:
+    unique_numbers.sort()
+    second_largest = unique_numbers[-2]
+    print("\nSecond Largest Distinct Number:", second_largest)
+else:
+    print("\nSecond largest distinct number does not exist.")
+
+# Sort remaining values in ascending order
+unique_numbers.sort()
+print("Sorted List:", unique_numbers)
+
+# Convert list into tuple
+result = tuple(unique_numbers)
+print("Tuple:", result)
+
+
+-------------Output-----------------
+
+Enter a number: 50
+Enter a number: 6
+Enter a number: 24
+Enter a number: 39
+Enter a number: 76
+Enter a number: 22
+Enter a number: 3
+Enter a number: 64
+Enter a number: 52
+Enter a number: 66
+
+Second Largest Distinct Number: 66
+Sorted List: [3, 6, 22, 24, 39, 50, 52, 64, 66, 76]
+Tuple: (3, 6, 22, 24, 39, 50, 52, 64, 66, 76)

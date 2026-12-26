@@ -1,0 +1,36 @@
+# Accept employee details
+name = input("Enter Employee Name: ")
+basic_salary = float(input("Enter Basic Salary: "))
+
+# Calculate allowances and deductions
+hra = basic_salary * 0.20
+da = basic_salary * 0.10
+pf = basic_salary * 0.12
+
+# Calculate gross and net salary
+gross_salary = basic_salary + hra + da
+net_salary = gross_salary - pf
+
+# Display employee details
+print("\n------- EMPLOYEE SALARY DETAILS -------")
+print("Employee Name:", name)
+print("Basic Salary:", basic_salary)
+print("HRA (20%):", hra)
+print("DA (10%):", da)
+print("PF Deduction (12%):", pf)
+print("---------------------------------------")
+print("Gross Salary:", gross_salary)
+print("Net Salary:", net_salary)
+
+
+-------Output-------
+
+------- EMPLOYEE SALARY DETAILS -------
+Employee Name: Vaishnavi
+Basic Salary: 510000.0
+HRA (20%): 102000.0
+DA (10%): 51000.0
+PF Deduction (12%): 61200.0
+---------------------------------------
+Gross Salary: 663000.0
+Net Salary: 601800.0

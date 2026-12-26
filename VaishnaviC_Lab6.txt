@@ -1,0 +1,63 @@
+# Create an empty dictionary
+students = {}
+
+# Accept names and marks of five students
+for i in range(5):
+    name = input("Enter student name: ")
+    marks = float(input("Enter marks: "))
+    students[name] = marks
+
+# Search for a student
+search_name = input("\nEnter student name to search: ")
+
+if search_name in students:
+    print("Student Found!")
+    print("Name:", search_name)
+    print("Marks:", students[search_name])
+
+    # Update student marks
+    new_marks = float(input("Enter updated marks: "))
+    students[search_name] = new_marks
+    print("Marks updated successfully!")
+else:
+    print("Student not found!")
+
+# Find student with highest marks
+topper = max(students, key=students.get)
+
+# Calculate class average
+average = sum(students.values()) / len(students)
+
+# Display student details
+print("\n------- STUDENT DETAILS -------")
+print("Student Dictionary:", students)
+print("Highest Scoring Student:", topper)
+print("Highest Marks:", students[topper])
+print("Class Average:", average)
+
+
+----------------Output----------------
+
+Enter student name: Vaishnavi
+Enter marks: 89
+Enter student name: Akanksha
+Enter marks: 65
+Enter student name: Siddhi
+Enter marks: 79
+Enter student name: Shruti
+Enter marks: 90
+Enter student name: Khushi
+Enter marks: 77
+
+Enter student name to search: Vaishnavi
+Student Found!
+Name: Vaishnavi
+Marks: 89.0
+Enter updated marks: 95
+Marks updated successfully!
+
+------- STUDENT DETAILS -------
+Student Dictionary: {'Vaishnavi': 95.0, 'Akanksha': 65.0, 'Siddhi': 79.0, 'Shruti': 90.0, 'Khushi': 77.0}
+Highest Scoring Student: Vaishnavi
+Highest Marks: 95.0
+Class Average: 81.2
