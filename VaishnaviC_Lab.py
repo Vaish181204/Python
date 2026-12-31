@@ -169,31 +169,32 @@
 # print("Highest Marks:", students[topper])
 # print("Class Average:", average)
 
-# Accept students enrolled in Python course
-python = set()
-n = int(input("Enter number of students in Python course: "))
+# # Accept students enrolled in Python course
+# python = set()
+# n = int(input("Enter number of students in Python course: "))
 
-for i in range(n):
-    name = input("Enter student name: ")
-    python.add(name)
+# for i in range(n):
+#     name = input("Enter student name: ")
+#     python.add(name)
 
-# Accept students enrolled in Power BI course
-powerbi = set()
-n = int(input("\nEnter number of students in Power BI course: "))
+# # Accept students enrolled in Power BI course
+# powerbi = set()
+# n = int(input("\nEnter number of students in Power BI course: "))
 
-for i in range(n):
-    name = input("Enter student name: ")
-    powerbi.add(name)
+# for i in range(n):
+#     name = input("Enter student name: ")
+#     powerbi.add(name)
 
-# Perform set operations
-both = python.intersection(powerbi)
-only_python = python.difference(powerbi)
-only_powerbi = powerbi.difference(python)
-atleast_one = python.union(powerbi)
+# # Perform set operations
+# both = python.intersection(powerbi)
+# only_python = python.difference(powerbi)
+# only_powerbi = powerbi.difference(python)
+# atleast_one = python.union(powerbi)
 
-# Display results
-print("\n------- COURSE ENROLLMENT DETAILS -------")
-print("Students in both courses:", both)
-print("Students only in Python:", only_python)
-print("Students only in Power BI:", only_powerbi)
-print("Students in at least one course:", atleast_one)
+# # Display results
+# print("\n------- COURSE ENROLLMENT DETAILS -------")
+# print("Students in both courses:", both)
+# print("Students only in Python:", only_python)
+# print("Students only in Power BI:", only_powerbi)
+# print("Students in at least one course:", atleast_one)
+
